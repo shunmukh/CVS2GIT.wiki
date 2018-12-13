@@ -28,6 +28,9 @@ Step4:
    #References
 
 http://www.cs.brandeis.edu/~guru/cvs.html
+
 https://www.mcs.anl.gov/~jacob/cvs2svn/cvs2git.html
+
 https://git-scm.com/docs/git-fast-import
+
 https://git-scm.com/book/en/v2/Getting-Started-Git-Basics
