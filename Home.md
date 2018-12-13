@@ -8,13 +8,18 @@ Welcome to the CVS2GIT wiki!
   * Access to CVSROOT folder (CVS Repository access is required)
 
 Step 1: 
+
     * python2 cvs2git --options=cvs2git-example.options
+
 Step2:
+
     * create a git repo and execute the next command (git init)
     * cat ../cvs2svn-tmp/git-blob.dat ../cvs2svn-tmp/git-dump.dat | git fast-import
 Step3:
- verify commits using gitk -all
+
+    *verify commits using gitk -all
 Step4:
-  
+
+    *push to remote  
  
    
