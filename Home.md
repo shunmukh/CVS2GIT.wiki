@@ -7,6 +7,9 @@ Welcome to the CVS2GIT wiki!
   * python2 (any version) is required
   * Access to CVSROOT folder (CVS Repository access is required)
 
+# Execute below steps one by one 
+#
+   
 Step 1: 
 
     * python2 cvs2git --options=cvs2git-example.options
